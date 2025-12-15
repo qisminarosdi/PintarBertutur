@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/startPage.unity
+    guid: 22d7b05f8aa06234abd42db96f2fa2ad
+  - enabled: 1
+    path: Assets/Scenes/main menu.unity
+    guid: 3fc8acdd13e6c734bafef6554d6fdbcd
+  - enabled: 1
+    path: Assets/Scenes/suaraAjaib.unity
+    guid: dd89c50d695d85c41b8e295378df1c41
+  - enabled: 1
+    path: Assets/Scenes/bukuCerita.unity
+    guid: 040d57e832e54224686859ce38de8bda
+  - enabled: 1
+    path: Assets/Scenes/ikutBelajar.unity
+    guid: 4ea577a2213b004438b7c3b40de5f13f
+  - enabled: 0
+    path: Assets/Scenes/cariObjek.unity
+    guid: 677a3a1e6fdd4f34f859faa9fca98841
+  - enabled: 1
+    path: Assets/Scenes/belon.unity
+    guid: 82763287f251b4a47bc680e7c6b8f2ab
+  - enabled: 1
+    path: Assets/Scenes/star.unity
+    guid: 84f0918cd052c2e43a9ab0a6f2088e5e
+  - enabled: 1
+    path: Assets/Scenes/cariObjek.unity
+    guid: 677a3a1e6fdd4f34f859faa9fca98841
+  - enabled: 0
+    path: Assets/Scenes/dandelion.unity
+    guid: 046fb523dcb2e4344bee7dcfacf6dd12
+  - enabled: 1
+    path: Assets/Scenes/vokal.unity
+    guid: 2069efa6f5ed5b84cbc0ddc03f5a6397
+  - enabled: 1
+    path: Assets/Scenes/aVokal.unity
+    guid: 666eb65ec5c34914daae3dec7841de92
+  - enabled: 1
+    path: Assets/Scenes/eVokal.unity
+    guid: d3146ea7a4dbc2242b05d0d5ed4cf73a
+  - enabled: 1
+    path: Assets/Scenes/iVokal.unity
+    guid: 7b6757c39e9bf9a4392a3e62c5a02580
+  - enabled: 1
+    path: Assets/Scenes/oVokal.unity
+    guid: a678a94365ad8c443b717000de11722e
+  - enabled: 1
+    path: Assets/Scenes/uVokal.unity
+    guid: 5c7ee94833539f04da6b52c7bbcc8ee4
+  - enabled: 1
+    path: Assets/Scenes/konsonan.unity
+    guid: cd311ddc5124e91498175bae6b25286d
+  - enabled: 1
+    path: Assets/Scenes/bKonsonan.unity
+    guid: a61b26af7a63c5e4eb0d4c6e7edd5846
+  - enabled: 1
+    path: Assets/Scenes/dKonsonan.unity
+    guid: 0c46e9688668afa44872b810789d4fca
+  - enabled: 1
+    path: Assets/Scenes/mKonsonan.unity
+    guid: d5dc67a17302c6343824dd91d43febe1
+  - enabled: 1
+    path: Assets/Scenes/pKonsonan.unity
+    guid: f0891b0b150908e4099298078cef0ca2
+  - enabled: 1
+    path: Assets/Scenes/tKonsonan.unity
+    guid: 6b9580da5d98f9c449d34162eb6091df
+  - enabled: 1
+    path: Assets/Scenes/nKonsonan.unity
+    guid: 2a0ce486c94574047b6a641cbe0d2e95
+  - enabled: 1
+    path: Assets/Scenes/kKonsonan.unity
+    guid: 06d6c2fdd320ac044abb55bda1e4b7dc
+  - enabled: 1
+    path: Assets/Scenes/gKonsonan.unity
+    guid: 0da0e7a3544ab97468303064b55a0080
+  - enabled: 1
+    path: Assets/Scenes/sKonsonan.unity
+    guid: 6950dfd1cf0c76948b7ce0a0263c0d38
+  - enabled: 1
+    path: Assets/Scenes/gagak1.unity
+    guid: 82b0a5fc5db1b974995e3a2b1a169e61
+  - enabled: 1
+    path: Assets/Scenes/gagak2.unity
+    guid: 742ba0b7804d9654cbfe8f3741788e43
+  - enabled: 1
+    path: Assets/Scenes/gagak3.unity
+    guid: 7ab1b09944bbe0c41b701adc2013f241
+  - enabled: 1
+    path: Assets/Scenes/gagak4.unity
+    guid: 4cac489341ebaf141b4b5ebb9482fa7d
+  - enabled: 1
+    path: Assets/Scenes/gagak5.unity
+    guid: dcf84c9a0d5db9141bd1ed53f3d3564e
+  - enabled: 1
+    path: Assets/Scenes/gagak6.unity
+    guid: 3449f1af2bcd0884d83d7067906ab75c
+  - enabled: 1
+    path: Assets/Scenes/ali2.unity
+    guid: ed8d46a60fbbf6644a308b9cb148536c
+  - enabled: 1
+    path: Assets/Scenes/ali1.unity
+    guid: a553339d54d5bf141ac789fb47e3a7eb
+  - enabled: 1
+    path: Assets/Scenes/ali3.unity
+    guid: 89d91c2e49229f84187cbfd57618c32b
+  - enabled: 1
+    path: Assets/Scenes/ali4.unity
+    guid: 1302867b5e3383343b3cfef1b7fe26d6
+  - enabled: 1
+    path: Assets/Scenes/ali5.unity
+    guid: 2be91cf1c395d5a488b7ccd4fd324060
+  - enabled: 1
+    path: Assets/Scenes/arnab1.unity
+    guid: cd80fa93e1c4fdd4ca12bc8d6ef9c732
+  - enabled: 1
+    path: Assets/Scenes/arnab2.unity
+    guid: d083a5bd731aeb34eb670a8404098167
+  - enabled: 1
+    path: Assets/Scenes/arnab3.unity
+    guid: b0b3b6e1cf75c314abc2d313b8a45b0e
+  - enabled: 1
+    path: Assets/Scenes/arnab4.unity
+    guid: ca4dea315e0892640982de7d36a2f8e9
+  - enabled: 1
+    path: Assets/Scenes/cariHaiwan.unity
+    guid: 5c3dbfa8bd2c6964ab7c9c95906b4e10
+  - enabled: 1
+    path: Assets/Scenes/cariRoom.unity
+    guid: c1ad0d8cbbef4c543b154bf0eb9f6f3c
+  - enabled: 1
+    path: Assets/Scenes/instruction.unity
+    guid: 6b076c65cf615a5469b22abed969a748
+  - enabled: 1
+    path: Assets/Scenes/starInstruction.unity
+    guid: 09615a743d94d684eb78a59c8f43d19d
+  - enabled: 1
+    path: Assets/Scenes/instrucionHaiwan.unity
+    guid: c56e65a22f321874993b387c9e3979dd
+  - enabled: 1
+    path: Assets/Scenes/RoomInstruction.unity
+    guid: 2be926d2d85922d4db01d7f48a400ae7
+  m_configObjects:
+    com.unity.adaptiveperformance.google.android.provider_settings: {fileID: 11400000, guid: 89e8e0c3da6c47342abe903a70432570, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: c838533d23351804892f5269854b792d, type: 2}
+    com.unity.adaptiveperformance.samsung.android.provider_settings: {fileID: 11400000, guid: 2d81f29690b2a4f40b13564e64d8880a, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 413355d600d6ff94bbbc40b08440c51a, type: 2}
